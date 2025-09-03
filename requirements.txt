@@ -1,0 +1,36 @@
+# 基础计算
+numpy
+scipy
+pandas
+
+# 图形计算
+shapely # 平面几何图形库。把多边形用对象表示。
+pymunk # 简易的2D物理引擎，也包含平面几何图形。
+
+# 机器学习
+scikit-learn # 各种常用的监督学习和无监督学习算法，包括回归、分类、聚类、降维等
+scikit-optimize # 优化算法
+
+# 图形化
+scikit-plot # 快速简洁的画出用 Matplotlib 要写很多行语句才能画出的图
+matplotlib # 绘图库，还可以添加交互式控件（滑块、按钮等）https://matplotlib.net.cn/stable/gallery/widgets/slider_demo.html
+
+# 优雅语法糖
+pipe # “管道”编程库，可以让函数从左往右接着写，就像正常说话一样非常优雅
+
+# 驱动代码
+
+## 机械力学
+scikit-spatial # 空间几何计算库，支持点、线、面等空间对象的计算
+pybullet # 物理引擎，支持刚体、软体、布料等多种物理模拟
+
+## 地理学
+geopandas # 在 Pandas 的基础上增加了地理信息处理功能，支持地理数据的读取、处理和可视化
+geopy # 地理编码和地理计算库，可以处理地理位置的转换和计算
+
+# 性能优化
+taichi
+numbas
+pyarrow
+
+tf.transformations # 好好调查一下
